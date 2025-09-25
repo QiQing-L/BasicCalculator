@@ -21,6 +21,10 @@ public class BasicCalculator {
         double product = firstNum * secondNum;
         System.out.printf("The product is: %.2f" , product);
 
+        myCalculator.close();
+
+
+
 
 
 
