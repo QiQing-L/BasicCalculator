@@ -19,7 +19,8 @@ public class BasicCalculator {
                 " This is a multiply Only calculator. ");
 
         double product = firstNum * secondNum;
-        System.out.println("The product is: " + product);
+        System.out.printf("The product is: %.2f" , product);
+
 
 
 
