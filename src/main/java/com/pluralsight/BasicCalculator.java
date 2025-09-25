@@ -18,6 +18,11 @@ public class BasicCalculator {
         System.out.println("Possible calculations: Multiply." +
                 " This is a multiply Only calculator. ");
 
+        double product = firstNum * secondNum;
+        System.out.println("The product is: " + product);
+
+
+
 
     }
 }
